@@ -1,0 +1,9 @@
+body {
+    background: linear-gradient(to right, yellow, green);
+    animation: backgroundAnimation 3s infinite;
+}
+
+@keyframes backgroundAnimation {
+    0% { background-position: 0%; }
+    100% { background-position: 100%; }
+}
